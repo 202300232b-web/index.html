@@ -1,190 +1,56 @@
 <!DOCTYPE html>
-<html lang="es">
+<html lang="en">
 <head>
     <meta charset="UTF-8">
-    <title>Perfil Académico - Renzo David Rocha Huaman</title>
-    <style>
-        body {
-            font-family: 'Segoe UI', Arial, sans-serif;
-            background-color: #f0f2f5;
-            color: #333;
-            margin: 0;
-            padding: 20px;
-        }
-
-        header {
-            background: linear-gradient(135deg, #1e3a8a, #3b82f6);
-            color: white;
-            padding: 40px;
-            text-align: center;
-            border-radius: 15px;
-            margin-bottom: 25px;
-            box-shadow: 0 4px 10px rgba(0,0,0,0.1);
-        }
-
-        .foto {
-            width: 120px;
-            height: 120px;
-            border-radius: 50%;
-            border: 4px solid white;
-            margin-bottom: 15px;
-            object-fit: cover;
-        }
-
-        nav {
-            background: white;
-            padding: 15px;
-            text-align: center;
-            border-radius: 10px;
-            margin-bottom: 25px;
-            box-shadow: 0 2px 5px rgba(0,0,0,0.05);
-        }
-
-        nav a {
-            text-decoration: none;
-            color: #3b82f6;
-            font-weight: bold;
-            margin: 0 20px;
-        }
-
-        .contenedor {
-            display: flex;
-            gap: 25px;
-            max-width: 1000px;
-            margin: auto;
-        }
-
-        section { flex: 2; }
-        aside { flex: 1; }
-
-        .tarjeta {
-            background: white;
-            padding: 25px;
-            border-radius: 12px;
-            margin-bottom: 20px;
-            border-left: 6px solid #1e3a8a;
-            box-shadow: 0 2px 8px rgba(0,0,0,0.08);
-        }
-
-        .azul { border-left-color: #3b82f6; }
-        .verde { border-left-color: #10b981; }
-        .naranja { border-left-color: #f59e0b; }
-        .rojo { border-left-color: #ef4444; }
-
-        h3 { margin-top: 0; color: #1e3a8a; }
-
-        /* Estilos específicos para contacto */
-        .contacto-item {
-            display: flex;
-            align-items: center;
-            gap: 10px;
-            margin-bottom: 10px;
-            font-size: 1.05rem;
-        }
-
-        .contacto-item strong { color: #1e3a8a; }
-
-        .btn-ws { color: #25d366; font-weight: bold; text-decoration: none; }
-        .btn-fb { color: #1877f2; font-weight: bold; text-decoration: none; }
-
-        .buscador-caja {
-            background: #fff;
-            padding: 20px;
-            border-radius: 12px;
-            border: 1px solid #ddd;
-        }
-
-        input {
-            width: 100%;
-            padding: 10px;
-            margin: 15px 0;
-            border: 1px solid #ccc;
-            border-radius: 5px;
-            box-sizing: border-box;
-        }
-
-        button {
-            background-color: #10b981;
-            color: white;
-            border: none;
-            padding: 12px;
-            width: 100%;
-            font-weight: bold;
-            border-radius: 5px;
-            cursor: pointer;
-        }
-
-        footer {
-            text-align: center;
-            padding: 40px;
-            color: #6b7280;
-            font-size: 0.9rem;
-        }
-    </style>
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>USO DE ENLACES RELATIVOS</title>
 </head>
 <body>
-
-    <header>
-        <img src="img2.jpg" alt="Renzo Rocha" class="foto">
-        <h1>Renzo David Rocha Huaman</h1>
-        <p>Estudiante de Ingeniería de Sistemas | UTEA - Apurímac</p>
+    <header id="inicio"> <h1 id="titulo1">BIENVENIDOS A LA PAGINA WEB</h1>
     </header>
 
-    <nav>
-        <a href="#perfil">PERFIL</a>
-        <a href="#estudios">ESTUDIOS</a>
-        <a href="#hobbies">HOBBIES</a>
-        <a href="#contacto">CONTACTO</a>
-    </nav>
+<nav>
+    <ul>
+        <li><a href="#titulo1">IR AL TITULO PRINCIPAL</a></li>
+        <li><a href="#seccion">IR A LA SECCIÓN</a></li>
+        <li><a href="#seccion2">IR A LA SECCIÓN DE CONTACTO</a></li>
+    </ul>
+</nav>
 
-    <div class="contenedor">
-        <section>
-            <div class="tarjeta azul" id="perfil">
-                <h3>Resumen Profesional</h3>
-                <p>Estudiante del sexto ciclo de Ingeniería de Sistemas en la <strong>Universidad Tecnológica de los Andes</strong>. Enfocado en el aprendizaje de tecnologías web y arquitectura de software.</p>
-            </div>
+<br>
+<br>
+<br>
+<br>
+<br>
+<br>
+<br>
+<br>
+<br>
+<br>
+<br>
+<br>
+<br>
+<br>
+<br>
+<br>
 
-            <div class="tarjeta verde" id="estudios">
-                <h3>Formación Académica</h3>
-                <p>Participando actualmente en el curso de <strong>Programación Web</strong>, dominando el diseño con HTML5 y CSS3.</p>
-            </div>
+<section id="seccion">
+    <h2>Nosotros</h2>
+    <p>Lorem, ipsum dolor sit amet consectetur adipisicing elit. Blanditiis natus assumenda id voluptatem fugiat harum amet unde excepturi laborum? Quasi eos amet voluptas nesciunt rerum, quam voluptatem provident accusamus totam.</p>
+    <a href="#inicio">Volver al menu principal</a> 
+</section>
 
-            <div class="tarjeta rojo" id="contacto">
-                <h3>Información de Contacto</h3>
-                <div class="contacto-item">
-                    <span>📱</span> <strong>Celular:</strong> 959247292
-                </div>
-                <div class="contacto-item">
-                    <span>💬</span> <strong>WhatsApp:</strong> <a href="https://wa.me/51959247292" target="_blank" class="btn-ws">Enviar mensaje</a>
-                </div>
-                <div class="contacto-item">
-                    <span>🔵</span> <strong>Facebook:</strong> <a href="https://www.facebook.com/search/top?q=renzo%20rocha%20rcc" target="_blank" class="btn-fb">renzo rocha rcc</a>
-                </div>
-            </div>
-        </section>
+<br>
+<br>
+<br>
+<br>
+<br>
 
-        <aside>
-            <div class="buscador-caja">
-                <h3>Buscador</h3>
-                <input type="text" placeholder="Buscar temas...">
-                <button>BUSCAR</button>
-            </div>
-            
-            <div class="tarjeta naranja" style="margin-top: 20px;">
-                <h3>Hobbies</h3>
-                <ul style="padding-left: 15px;">
-                    <li>Desarrollo Web</li>
-                    <li>Bailar</li>
-                    <li>estudiar</li>
-                </ul>
-            </div>
-        </aside>
-    </div>
-
-    <footer>
-        <strong>Universidad Tecnológica de los Andes</strong><br>
-        © 2026 - Programación Web
-    </footer>
+<section id="seccion2"> 
+    <h2>Contacto</h2>
+    <p>Lorem, ipsum dolor sit amet consectetur adipisicing elit. Blanditiis natus assumenda id voluptatem fugiat harum amet unde excepturi laborum? Quasi eos amet voluptas nesciunt rerum, quam voluptatem provident accusamus totam.</p>
+    <a href="#inicio">Volver al principal</a>
+</section>
 
 </body>
 </html>
